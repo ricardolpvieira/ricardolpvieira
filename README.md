@@ -14,6 +14,13 @@ Analista desenvolvedor, natural de São Paulo, atuando com **Python**, **Java**,
             src="https://img.shields.io/badge/Meu%20Site-ricardolpvieira.com.br-1A1E2E?style=for-the-badge&logo=google-chrome&logoColor=4285F4"
         />
     </a>
+    <a href="https://www.blog.ricardolpvieira.com.br/">
+        <img 
+            alt="blog" 
+            title="Acesse meu blog" 
+            src="https://img.shields.io/badge/Blog-blog.ricardolpvieira.com.br-1A1E2E?style=for-the-badge&logo=blogger&logoColor=FF5722"
+        />
+    </a>
     <a href="https://www.linkedin.com/in/ricardolpvieira/">
         <img 
             alt="linkedin" 
