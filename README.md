@@ -2,7 +2,7 @@
 
 **`Analista e Desenvolvedor · Python · Java · Aplicações Web`**
 
-Sou analista desenvolvedor, natural de São Paulo, atuando com **Python**, **Java**, **análise de sistemas** e **aplicações web**. Trabalho no dia a dia com performance de aplicações, desenvolvimento de sistemas e infraestrutura — e também conduzo minha própria consultoria de TI, a **Ricardo Web Sites & Técnico em Informática**, com suporte, redes, segurança, backup, servidores e cloud para empresas de 5 a 100 usuários em Barueri e região.
+Analista desenvolvedor, natural de São Paulo, atuando com **Python**, **Java**, **análise de sistemas** e **aplicações web**. Trabalho no dia a dia com performance de aplicações, desenvolvimento de sistemas e infraestrutura — e também conduzo minha própria consultoria de TI, a **Ricardo Web Sites & Técnico em Informática**, com suporte, redes, segurança, backup, servidores e cloud para empresas de 5 a 100 usuários em Barueri e região.
 
 📍 São Paulo · 🌐 [ricardolpvieira.com.br](https://ricardolpvieira.com.br/)
 
